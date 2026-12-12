@@ -1,4 +1,4 @@
-# Hilltop Restaurant Website — V17
+# Hilltop Restaurant Website — V18
 
 Complete Astro static website for Hilltop Restaurant. Built from the V4 baseline, with carefully integrated V5 content changes.
 
@@ -120,3 +120,13 @@ Dependencies could not be installed in the build environment (no network), so `a
 - `public/menus/hilltop-banquet-packet.pdf` replaced with the updated 6-page packet. Same file name, so the "Download Banquet Packet" button serves the new one.
 - Banquets page header: title is now "Banquets & Events" (replaces "Gather. Celebrate. Make it memorable."). The header is smaller and the buttons sit properly below the intro text. The intro uses the packet's wording.
 - Synced with the new packet: package renamed "Plated Dinner", "Vegetarian option" added to its choices, buffet sides list includes gluten-free pasta (upcharge), "Up to 4 options" on the Appetizer Banquet, updated included-items wording, and the $150 fee note now covers regular-menu orders too.
+
+## V18 changes (built on V17)
+- Site-wide compact spacing set in ONE place, the "V18" block at the end of the global styles in `src/layouts/Layout.astro`: section padding, page headers, h2 sizes, section headings, cards, and the banner. Adjust spacing there.
+- Each page now has a single `<style>` block (menu, drinks and banquets had 3–4 stacked blocks overriding each other).
+- Banquets page tightened: smaller gallery, tighter platter rows and cards, smaller headings. Desktop height 4,693px → 3,782px.
+- Other pages shrink with the site-wide change (Our Story 2,186 → 1,773px, homepage 3,715 → 3,450px). The Food Menu keeps the V16 compact layout (4,448px) with no line between categories.
+- `<meta name="hilltop-version" content="v18">` in every page's source. To confirm what's live, open a page, press Ctrl+U, and search for "hilltop-version".
+
+## Deploy check
+If the live Food Menu still shows a thin line between categories, or large category headings, the latest `src/pages/menu.astro` didn't reach GitHub. Open it on GitHub and check it contains "V18 final menu spacing"; if not, upload that file again.
