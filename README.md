@@ -1,4 +1,4 @@
-# Hilltop Restaurant Website — V14
+# Hilltop Restaurant Website — V15
 
 Complete Astro static website for Hilltop Restaurant. Built from the V4 baseline, with carefully integrated V5 content changes.
 
@@ -102,3 +102,12 @@ Dependencies could not be installed in the build environment (no network), so `a
 - New homepage order: Hero → Food → Banquets → Bar & Patio → Your place (with H crest divider) → Find us. Background colors now alternate, so neighboring sections no longer blend together.
 - "One more round, one more story" is now a carousel: Jack & Coke, the bar, blood orange martini, bar seating and a cocktail.
 - "Find us" carousel trimmed to exterior, patio and dining room, so the bar photos aren't shown twice.
+
+## V15 changes (built on V14)
+- Food Menu: narrower 980px column (intro, category bar and items line up), category headings centered between thin rules, tighter spacing and smaller headings. The page is about 18% shorter on desktop (6,705 → 5,519px) and phone (10,745 → 8,853px). Menu content unchanged.
+- Drinks: new `src/data/drinks.js` holds the cocktails, without prices.
+  - Signature Cocktails (year-round, from the Drink Book) plus a House classics line.
+  - Seasonal box, currently "Holiday Pours" from the holiday table tent. To change seasons, edit `seasonal.title`, `note` and `items` in `drinks.js`.
+- Drinks: every photo is labeled. New "Pull up a seat" gallery with the bar, bar seating and patio alongside the drink photos. A "See Our Cocktails" button jumps to the lists.
+- Not added from the Drink Book: wine, beer, mocktails, after-dinner martinis, desserts and the happy hour / brunch details.
+- The pink Collins-glass drink is labeled "House Cocktail" because the photo filename doesn't name it.

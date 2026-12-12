@@ -27,3 +27,22 @@ import Layout from '../layouts/Layout.astro';import {menu} from '../data/menu.js
 .menu-page-hero p{margin-bottom:14px}
 @media(max-width:560px){.menu-page-hero{padding:30px 0 24px}.menu-page-hero h1{font-size:2.5rem}}
 </style>
+
+<style>
+/* V15: compact menu — narrower column, centered category headings, tighter items. */
+.menu-body,.menu-nav,.menu-page-hero .container{width:min(980px,calc(100% - 44px))}
+.menu-nav{gap:22px;padding:14px 0}
+.menu-nav a:first-child{margin-left:auto}.menu-nav a:last-child{margin-right:auto}
+.menu-body{padding-bottom:44px}
+.menu-section{padding:30px 0}
+.menu-section-title{display:flex;align-items:center;gap:22px;margin:0 0 20px}
+.menu-section-title::before,.menu-section-title::after{content:"";flex:1;height:1px;background:#d6c8b6}
+.menu-section-title h2{font-size:clamp(1.8rem,2.6vw,2.35rem);margin:0;text-align:center;max-width:none}
+.menu-items{gap:14px 48px}
+.menu-item{padding-bottom:12px}
+.item-head h3{font-size:1.12rem}
+.menu-item p{font-size:.86rem;margin-top:4px;line-height:1.5}
+.menu-section .small-note{margin-top:16px;text-align:center}
+.disclaimer{margin-top:24px}
+@media(max-width:700px){.menu-section{padding:24px 0}.menu-section-title{gap:14px;margin-bottom:14px}.menu-items{gap:12px}.menu-nav{width:calc(100% - 32px)}}
+</style>
