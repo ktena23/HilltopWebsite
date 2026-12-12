@@ -1,0 +1,6 @@
+---
+import Layout from '../layouts/Layout.astro';
+import {site} from '../data/site.js';
+---
+<Layout title="Page Not Found | Hilltop Restaurant" noindex={true}><section class="page-hero"><div class="container"><img class="inner-page-crest" src="/assets/hilltop-badge.svg" alt="" width="42" height="42"/><span class="eyebrow">PAGE NOT FOUND</span><h1>This table's empty.</h1><p>The page you were looking for has moved or no longer exists. Try one of these instead, or call us at <a href={site.phoneHref}>{site.phone}</a>.</p><div class="nf-actions"><a class="button" href="/menu/">Food Menu</a><a class="button button-outline" href="/banquets/">Banquets &amp; Events</a><a class="button button-outline" href="/contact/">Hours &amp; Directions</a><a class="button button-outline" href="/">Home</a></div></div></section></Layout>
+<style>.nf-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}.page-hero p a{text-decoration:underline;text-underline-offset:3px}</style>

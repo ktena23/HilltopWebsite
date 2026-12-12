@@ -1,3 +1,8 @@
+// Hilltop food menu shown on /menu.
+// Each item: name, price, description, and optional tags:
+//   'gf'       = gluten-free (shows a GF mark)
+//   'advisory' = served raw / cooked to order (shows * and links to the consumer advisory)
+// Keep this in step with public/menus/hilltop-food-menu.pdf when prices change.
 export const menu = [
   {
     "name": "Starters",
@@ -5,7 +10,7 @@ export const menu = [
     "items": [
       {
         "name": "Traditional Wings",
-        "price": "8 for $12 \u00b7 12 for $16 \u00b7 16 for $20",
+        "price": "8 for $12 · 12 for $16 · 16 for $20",
         "description": "Breaded and deep-fried chicken wings served with your choice of sauce or dry rub."
       },
       {
@@ -26,7 +31,10 @@ export const menu = [
       {
         "name": "Shrimp Cocktail",
         "price": "$17",
-        "description": "Chilled jumbo shrimp served with cocktail sauce. Gluten-free."
+        "description": "Chilled jumbo shrimp served with cocktail sauce.",
+        "tags": [
+          "gf"
+        ]
       },
       {
         "name": "Fried Mozzarella",
@@ -57,7 +65,10 @@ export const menu = [
       {
         "name": "Southwest",
         "price": "$18",
-        "description": "Cajun grilled chicken, mixed greens, tomatoes, onions, avocado, bacon, red peppers, corn, and black bean salsa. Chipotle ranch dressing. Gluten-free."
+        "description": "Cajun grilled chicken, mixed greens, tomatoes, onions, avocado, bacon, red peppers, corn, and black bean salsa. Chipotle ranch dressing.",
+        "tags": [
+          "gf"
+        ]
       },
       {
         "name": "Red Fox",
@@ -77,12 +88,18 @@ export const menu = [
       {
         "name": "Asian Tuna",
         "price": "$22",
-        "description": "Mixed greens, sesame-crusted ahi tuna, cucumbers, tomatoes, mandarin oranges, red onion, and green apples. Asian sesame dressing."
+        "description": "Mixed greens, sesame-crusted ahi tuna, cucumbers, tomatoes, mandarin oranges, red onion, and green apples. Asian sesame dressing.",
+        "tags": [
+          "advisory"
+        ]
       },
       {
         "name": "Hilltop",
         "price": "$19",
-        "description": "Mixed greens, grilled chicken, walnuts, apples, cucumbers, tomatoes, feta, and Kalamata olives. Balsamic vinaigrette. Gluten-free."
+        "description": "Mixed greens, grilled chicken, walnuts, apples, cucumbers, tomatoes, feta, and Kalamata olives. Balsamic vinaigrette.",
+        "tags": [
+          "gf"
+        ]
       },
       {
         "name": "Chicken Fajita Salad",
@@ -113,12 +130,18 @@ export const menu = [
       {
         "name": "Cheeseburger",
         "price": "$16",
-        "description": "Lettuce, tomato, and American cheese."
+        "description": "Lettuce, tomato, and American cheese.",
+        "tags": [
+          "advisory"
+        ]
       },
       {
         "name": "Smash Burger",
         "price": "$18",
-        "description": "Cheddar jack cheese, bacon, pickles, and grilled onions."
+        "description": "Cheddar jack cheese, bacon, pickles, and grilled onions.",
+        "tags": [
+          "advisory"
+        ]
       },
       {
         "name": "Cowboy Burger",
@@ -138,7 +161,7 @@ export const menu = [
       {
         "name": "Chicken Quesadilla",
         "price": "$20",
-        "description": "Tomatoes, cheddar cheese, olives, onions, and jalape\u00f1os. Sour cream and salsa; no additional sides."
+        "description": "Tomatoes, cheddar cheese, olives, onions, and jalapeños. Sour cream and salsa; no additional sides."
       },
       {
         "name": "Gyro",
@@ -158,22 +181,22 @@ export const menu = [
     "items": [
       {
         "name": "Blackened Chicken",
-        "price": "$17 lunch \u00b7 $23 dinner",
+        "price": "$17 lunch · $23 dinner",
         "description": "Onions, roasted peppers, spinach, Cajun Alfredo sauce, and fettuccine."
       },
       {
-        "name": "Chicken Fran\u00e7aise",
-        "price": "$17 lunch \u00b7 $23 dinner",
-        "description": "Egg-battered chicken saut\u00e9ed in lemon butter and wine sauce, served with capellini."
+        "name": "Chicken Française",
+        "price": "$17 lunch · $23 dinner",
+        "description": "Egg-battered chicken sautéed in lemon butter and wine sauce, served with capellini."
       },
       {
         "name": "Chicken Parmesan",
-        "price": "$16 lunch \u00b7 $23 dinner",
+        "price": "$16 lunch · $23 dinner",
         "description": "Chicken topped with marinara and mozzarella. Served with bucatini."
       },
       {
         "name": "Eggplant Parmesan",
-        "price": "$16 lunch \u00b7 $22 dinner",
+        "price": "$16 lunch · $22 dinner",
         "description": "Eggplant topped with marinara and mozzarella. Served with bucatini."
       },
       {
@@ -188,17 +211,17 @@ export const menu = [
       },
       {
         "name": "Pasta Mediterranean",
-        "price": "$15 lunch \u00b7 $21 dinner",
+        "price": "$15 lunch · $21 dinner",
         "description": "Capellini in red sauce with tomatoes, spinach, Kalamata olives, garlic, and herbs. Feta."
       },
       {
-        "name": "House Scampi \u2014 Chicken",
-        "price": "$17 lunch \u00b7 $23 dinner",
-        "description": "Saut\u00e9ed chicken, capellini, cherry tomatoes, lemon, capers, garlic, and Chardonnay butter sauce."
+        "name": "House Scampi — Chicken",
+        "price": "$17 lunch · $23 dinner",
+        "description": "Sautéed chicken, capellini, cherry tomatoes, lemon, capers, garlic, and Chardonnay butter sauce."
       },
       {
-        "name": "House Scampi \u2014 Shrimp",
-        "price": "$18 lunch \u00b7 $26 dinner",
+        "name": "House Scampi — Shrimp",
+        "price": "$18 lunch · $26 dinner",
         "description": "Shrimp, capellini, cherry tomatoes, lemon, capers, garlic, and Chardonnay butter sauce."
       }
     ]
@@ -210,7 +233,11 @@ export const menu = [
       {
         "name": "12 oz New York Strip",
         "price": "$37",
-        "description": "Garlic butter and choice of side. Gluten-free."
+        "description": "Garlic butter and choice of side.",
+        "tags": [
+          "gf",
+          "advisory"
+        ]
       },
       {
         "name": "Peach Brandy Pork Chops",
@@ -220,7 +247,7 @@ export const menu = [
       {
         "name": "Sirloin Steak Tips",
         "price": "$29",
-        "description": "Marinated tenderloin tips, portobello mushrooms, asparagus, roasted red peppers, balsamic demi-glaze, garlic mashed potatoes."
+        "description": "Marinated tenderloin tips, portobello mushrooms, asparagus, roasted red peppers, balsamic demi-glace, garlic mashed potatoes."
       },
       {
         "name": "Short Rib Ragu",
@@ -230,7 +257,10 @@ export const menu = [
       {
         "name": "Drunken Delmonico",
         "price": "$37",
-        "description": "Grilled Delmonico steak, bell peppers, mushrooms, onions, burgundy demi-glaze, and mashed potatoes."
+        "description": "Grilled Delmonico steak, bell peppers, mushrooms, onions, burgundy demi-glace, and mashed potatoes.",
+        "tags": [
+          "advisory"
+        ]
       }
     ]
   },
@@ -245,12 +275,12 @@ export const menu = [
       },
       {
         "name": "Stuffed Sole",
-        "price": "$19 lunch \u00b7 $25 dinner",
+        "price": "$19 lunch · $25 dinner",
         "description": "Seafood-stuffed sole baked in creamy lemon sauce with roasted potatoes."
       },
       {
         "name": "Fish and Chips",
-        "price": "$17 lunch \u00b7 $24 dinner",
+        "price": "$17 lunch · $24 dinner",
         "description": "Beer-battered cod, French fries, and coleslaw; no additional sides."
       },
       {

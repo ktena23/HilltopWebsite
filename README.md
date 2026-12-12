@@ -1,4 +1,4 @@
-# Hilltop Restaurant Website — V7
+# Hilltop Restaurant Website — V11
 
 Complete Astro static website for Hilltop Restaurant. Built from the V4 baseline, with carefully integrated V5 content changes.
 
@@ -33,3 +33,53 @@ Source and ZIP integrity checked. Production Astro build could not be completed 
 - Pulled interior content sections closer to their introductions.
 - Reduced footer padding and link spacing without removing content.
 - SpotOn ordering URL remains pending.
+
+
+## V9 changes (built on V8; shared CSS kept, new rules appended at the end of Layout.astro)
+**Fixes**
+- Phone header: the Order button and menu icon now sit side by side (V8 stacked them, making the header twice as tall). Menu icon is a proper 44px tap target that turns into an X; Esc closes it.
+- Interior pages: the current page is now underlined in the Espresso header (V8's active colour was nearly invisible).
+- Order button: no longer sends people to the Contact page. While `orderUrl` in `src/data/site.js` is empty it reads **Call to Order** and dials 860-477-1054; paste the Hilltop SpotOn link there and it becomes **Order Online** everywhere.
+- Menu: "demi-glaze" typo fixed (2 items); GF marks and * consumer-advisory marks added to match the printed PDF; multi-price items (wings) no longer squeeze the name on phones.
+
+**Brand**
+- Logos, H badge, favicon set (ico, Apple touch icon, Android icons, web manifest) and link-preview image now come straight from the official Hilltop Brand Kit.
+- Gloock and Instrument Sans are self-hosted from the supplied font files (`public/fonts`, SIL Open Font License) instead of loading from Google.
+- Eyebrow labels use Espresso instead of Walnut (brand guide: Walnut is for rules and icons, never small text).
+
+**Content and layout**
+- All address, phone, hours, email and family-restaurant details live in `src/data/site.js` and feed every page.
+- Homepage "Find us" section shows phone and hours. Footer shows phone, full address and hours.
+- Food Menu: tighter section spacing, smaller section headings, repeated "HILLTOP RESTAURANT" labels removed, category bar highlights the section you are reading.
+- Drinks page: removed the internal note about unpublished drink names; replaced with guest-facing copy.
+- Our Story: new "Part of a family of restaurants" band linking to Ellington Pizza and Beni's.
+- Contact: "Visit website" links appear automatically once `website` is filled in for each family restaurant.
+- Banquet inquiry email now checks required fields first and puts the date and name in the subject line.
+
+**SEO and hosting**
+- Full Google restaurant data (phone, ZIP, hours, menu link, cuisine). Absolute link-preview image so texts and Facebook show the logo card.
+- New branded 404 page; `wrangler.jsonc` tells Cloudflare to use it.
+- `robots.txt`, `sitemap.xml`, and `_headers` (security headers, font caching, and noindex on the workers.dev test address only).
+
+## Still pending before launch
+- Hilltop SpotOn URL → `orderUrl` in `src/data/site.js`.
+- Ellington Pizza and Beni's website addresses → `family[].website` in `src/data/site.js`.
+- Confirm "Since 2013" on Our Story.
+- Photography (placeholders unchanged).
+- The printed food-menu PDF says the banquet room holds "up to 95 guests"; the banquet packet and website say 90 (buffet) / 85 (plated).
+
+## V9 verification
+Dependencies could not be installed in the build environment (no network), so `astro build` was not run. Every page was instead compiled through a TypeScript/JSX check of the Astro templates (no syntax errors), rendered, and screenshotted at desktop and phone widths; the mobile menu, menu category highlight, banquet email and internal links were tested in a browser. **Check the Cloudflare build log after committing.**
+
+## V10 changes (built on V9)
+- Homepage hero now uses the chicken bacon ranch pizza photo (`public/photos/home-hero-*`), in three sizes so phones download a smaller file. On desktop it's cropped so the old "restaurant & bar" menu cover doesn't show behind the headline. A dark fade keeps the text readable.
+- Removed the "Professional Hilltop photography coming soon" note from the hero.
+- Next: drinks and banquet photos go in the remaining photo spots.
+
+## V11 changes (built on V10)
+- Homepage: Bar & Patio section uses the Jack & Coke photo; the "Bring everyone together" banquet band now has the banquet room photo behind it.
+- Drinks page: blood orange martini beside the intro, plus a three-photo strip (Collins cocktail, blood orange martini, Jack & Coke).
+- Banquets page: new photo gallery under the intro (room with windows, room set for an event, buffet counter).
+- Photos are in `public/photos/` as WebP in two sizes. The supplied drink and banquet photos were about 1024px wide; swap in full-size originals with the same file names for sharper images.
+- Not used: the shot with the photographer's light stand and the near-duplicate room angles.
+- Still placeholders: homepage food photo, homepage exterior ("Find us"), Our Story.

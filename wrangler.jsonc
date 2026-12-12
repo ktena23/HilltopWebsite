@@ -1,5 +1,12 @@
 {
+  // Cloudflare Worker for the Hilltop website (static assets only).
   "name": "hilltopwebsite",
   "compatibility_date": "2026-10-31",
-  "assets": { "directory": "./dist" }
+  "assets": {
+    "directory": "./dist",
+    // Serve dist/404.html (with the site header and footer) for unknown URLs.
+    "not_found_handling": "404-page",
+    // /menu and /menu/ both work; Cloudflare redirects to the trailing-slash version.
+    "html_handling": "auto-trailing-slash"
+  }
 }
