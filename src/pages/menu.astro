@@ -46,3 +46,22 @@ import Layout from '../layouts/Layout.astro';import {menu} from '../data/menu.js
 .disclaimer{margin-top:24px}
 @media(max-width:700px){.menu-section{padding:24px 0}.menu-section-title{gap:14px;margin-bottom:14px}.menu-items{gap:12px}.menu-nav{width:calc(100% - 32px)}}
 </style>
+<style>
+/* V16: tighter still — less space inside and between sections. */
+.menu-body{padding-top:4px;padding-bottom:32px}
+.menu-section{padding:18px 0 14px;border-bottom:0}
+.menu-section-title{margin:0 0 10px;gap:18px}
+.menu-section-title h2{font-size:clamp(1.6rem,2.2vw,2rem);line-height:1.1}
+.menu-items{gap:0 40px}
+.menu-item{padding:9px 0 10px}
+.item-head h3{font-size:1.05rem;line-height:1.25}
+.item-head .price{font-size:.92rem}
+.item-head-multi{gap:2px}
+.menu-item p{font-size:.84rem;line-height:1.45;margin-top:2px}
+.menu-section .small-note{margin-top:10px;margin-bottom:0}
+.disclaimer{margin-top:16px}
+.menu-page-hero{padding:30px 0 22px}
+.menu-page-hero h1{font-size:clamp(2.2rem,3.4vw,3.2rem);margin:6px 0 8px}
+@media(max-width:700px){.menu-section{padding:14px 0 10px}.menu-item{padding:8px 0}}
+</style>
+

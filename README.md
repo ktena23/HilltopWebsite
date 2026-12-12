@@ -1,4 +1,4 @@
-# Hilltop Restaurant Website — V15
+# Hilltop Restaurant Website — V17
 
 Complete Astro static website for Hilltop Restaurant. Built from the V4 baseline, with carefully integrated V5 content changes.
 
@@ -111,3 +111,12 @@ Dependencies could not be installed in the build environment (no network), so `a
 - Drinks: every photo is labeled. New "Pull up a seat" gallery with the bar, bar seating and patio alongside the drink photos. A "See Our Cocktails" button jumps to the lists.
 - Not added from the Drink Book: wine, beer, mocktails, after-dinner martinis, desserts and the happy hour / brunch details.
 - The pink Collins-glass drink is labeled "House Cocktail" because the photo filename doesn't name it.
+
+## V16 changes (built on V15)
+- Food Menu tightened further: removed the extra line under each category (the centered heading's rules already separate sections), much less space around categories and items, and smaller category headings, item names and intro. Desktop height: 6,705px (V14) → 5,519px (V15) → 4,449px (V16). Menu content unchanged.
+- Drinks page made smaller and tighter: compact intro header, shorter landscape martini photo, smaller headings, tighter cocktail lists, shorter gallery rows. Desktop height 3,732px → 2,864px.
+
+## V17 changes (built on V16)
+- `public/menus/hilltop-banquet-packet.pdf` replaced with the updated 6-page packet. Same file name, so the "Download Banquet Packet" button serves the new one.
+- Banquets page header: title is now "Banquets & Events" (replaces "Gather. Celebrate. Make it memorable."). The header is smaller and the buttons sit properly below the intro text. The intro uses the packet's wording.
+- Synced with the new packet: package renamed "Plated Dinner", "Vegetarian option" added to its choices, buffet sides list includes gluten-free pasta (upcharge), "Up to 4 options" on the Appetizer Banquet, updated included-items wording, and the $150 fee note now covers regular-menu orders too.
