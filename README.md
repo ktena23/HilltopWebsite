@@ -1,4 +1,4 @@
-# Hilltop Restaurant Website — V13
+# Hilltop Restaurant Website — V14
 
 Complete Astro static website for Hilltop Restaurant. Built from the V4 baseline, with carefully integrated V5 content changes.
 
@@ -97,3 +97,8 @@ Dependencies could not be installed in the build environment (no network), so `a
 - Our Story: the placeholder is replaced by the dining room photo.
 - Not used: the sign close-up (it shows the older "restaurant & bar" sign as the subject) and a near-duplicate bar-room angle.
 - No photo placeholders remain on the site.
+
+## V14 changes (built on V13)
+- New homepage order: Hero → Food → Banquets → Bar & Patio → Your place (with H crest divider) → Find us. Background colors now alternate, so neighboring sections no longer blend together.
+- "One more round, one more story" is now a carousel: Jack & Coke, the bar, blood orange martini, bar seating and a cocktail.
+- "Find us" carousel trimmed to exterior, patio and dining room, so the bar photos aren't shown twice.
