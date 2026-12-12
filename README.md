@@ -1,4 +1,4 @@
-# Hilltop Restaurant Website — V20
+# Hilltop Restaurant Website — V22
 
 Complete Astro static website for Hilltop Restaurant. Built from the V4 baseline, with carefully integrated V5 content changes.
 
@@ -141,3 +141,15 @@ If the live Food Menu still shows a thin line between categories, or large categ
 - Homepage "Find us" carousel adds "Chef Juan", "Wood Fired Oven" and "Fresh Homemade Bread" (6 slides).
 - Family websites added in `src/data/site.js`: Ellington Pizza (ellingtonpizzarestaurant.com) and Beni's (benisct.com). "Visit website" buttons now show on Our Story and Contact.
 - Our Story "family" section redesigned: three restaurants side by side (Willington, Ellington, Vernon) joined by dotted lines, with still, freestanding logos (no boxes, soft shadow for depth). Each shows town, address, phone and a website button, with "You are here" on Hilltop. A faint H crest sits behind the heading. Stacks vertically on phones.
+
+## V21 changes (built on V20)
+- Header stays fixed at the top while scrolling, on every page, with a soft shadow once you scroll. The phone menu opens directly under it from anywhere on the page. A small script in Layout.astro measures the header height (`--header-h`) so jump links (menu categories, "See Our Cocktails", "Inquire About an Event") land just below it.
+- Food Menu: the category bar sticks directly under the header.
+- Our Story: removed the "We look forward to seeing you." banner and its Visit Hilltop button.
+- Homepage "Your place" cards: the Food Menu / Explore Drinks / Private Events links are now small outlined buttons with no arrows, matching the Download Food Menu PDF button. Shared `.button-sm` style; outlined buttons fill Espresso on hover site-wide.
+
+## V22 changes (built on V21)
+- Contact: removed the top banner ("Visit us / Come see us in Willington"). "Find us / Hilltop Restaurant" now starts right under the header and is the page's main heading.
+- Contact: the "Also in our family" column (now on Our Story) is replaced by "Follow us on social media", with Facebook and Instagram tiles, a line saying that's where to find daily and weekend specials and live music updates on Fridays and Saturdays, and three small tags.
+- Social links live in `site.social` in `src/data/site.js`. **They are educated guesses (facebook.com/hilltopwillington, instagram.com/hilltopwillington); confirm both open your pages and edit there if not.**
+- "Get Directions" button arrow removed.

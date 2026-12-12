@@ -41,7 +41,15 @@ export const site = {
   // "Order Online" and opens SpotOn in a new tab — no other file needs editing.
   orderUrl: '',
 
-  // Shown on the Contact page under "Also in Our Family".
+  // Social media (Contact page). CONFIRM these links open your real pages.
+  social: {
+    facebook: 'https://www.facebook.com/hilltopwillington',
+    instagram: 'https://www.instagram.com/hilltopwillington',
+    handle: 'Hilltop Willington',
+    instagramHandle: '@hilltopwillington',
+  },
+
+  // Sister restaurants (Our Story page).
   family: [
     {
       name: 'Ellington Pizza Restaurant',
