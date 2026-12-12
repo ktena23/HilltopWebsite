@@ -1,4 +1,4 @@
-# Hilltop Restaurant Website — V24
+# Hilltop Restaurant Website — V25
 
 Complete Astro static website for Hilltop Restaurant. Built from the V4 baseline, with carefully integrated V5 content changes.
 
@@ -158,3 +158,6 @@ If the live Food Menu still shows a thin line between categories, or large categ
 
 ## V24 changes (built on V23)
 - New `public/_redirects`: permanent (301) redirects from the old Hibu site's page addresses to the new pages, so old Google results and bookmarks still work. /about → /our-story/, /menus/... → /menu/, /breakfast → /menu/, /banquet → /banquets/, /gallery and /reviews → home, /locations → /our-story/, /contact-us → /contact/. Add a line to that file for any other old address that turns up.
+
+## V25 fix
+- Removed the `/menus/*` redirect added in V24. It also caught the PDF downloads (`/menus/hilltop-banquet-packet.pdf`, `/menus/hilltop-food-menu.pdf`) and sent them to the Food Menu page. Only plain `/menus` and `/menus/` redirect now; both PDFs download normally.
