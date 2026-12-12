@@ -1,4 +1,4 @@
-# Hilltop Restaurant Website — V23
+# Hilltop Restaurant Website — V24
 
 Complete Astro static website for Hilltop Restaurant. Built from the V4 baseline, with carefully integrated V5 content changes.
 
@@ -155,3 +155,6 @@ If the live Food Menu still shows a thin line between categories, or large categ
 - Facebook link is now https://www.facebook.com/hilltopbarandrestaurant (tile reads "Hilltop Bar & Restaurant"). Instagram @hilltopwillington confirmed.
 - "Since 2013" on Our Story confirmed by owner; no change needed.
 - `public/menus/hilltop-food-menu.pdf`: the banquet banner on page 2 now reads "up to **90** guests" (was 95), matching the banquet packet and website. The digits were redrawn in Gloock over the menu image, and the PDF's hidden searchable text was corrected too. **Update the original design file as well**, so the next exported menu doesn't bring back 95.
+
+## V24 changes (built on V23)
+- New `public/_redirects`: permanent (301) redirects from the old Hibu site's page addresses to the new pages, so old Google results and bookmarks still work. /about → /our-story/, /menus/... → /menu/, /breakfast → /menu/, /banquet → /banquets/, /gallery and /reviews → home, /locations → /our-story/, /contact-us → /contact/. Add a line to that file for any other old address that turns up.

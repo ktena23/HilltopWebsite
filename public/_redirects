@@ -1,0 +1,26 @@
+# Old hilltopct.net (Hibu) page addresses -> new pages. 301 = permanent, keeps Google ranking.
+# Add more lines as old addresses turn up: /old-path  /new-page/  301
+/about              /our-story/   301
+/about/             /our-story/   301
+/about-us           /our-story/   301
+/about-us/          /our-story/   301
+/locations          /our-story/   301
+/locations/         /our-story/   301
+/locations/*        /our-story/   301
+/menu               /menu/        301
+/menus              /menu/        301
+/menus/             /menu/        301
+/menus/*            /menu/        301
+/dinner-menu        /menu/        301
+/lunch-menu         /menu/        301
+/breakfast          /menu/        301
+/breakfast/         /menu/        301
+/banquet            /banquets/    301
+/banquet/           /banquets/    301
+/banquets-events    /banquets/    301
+/gallery            /             301
+/gallery/           /             301
+/reviews            /             301
+/reviews/           /             301
+/contact-us         /contact/     301
+/contact-us/        /contact/     301
