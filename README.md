@@ -1,4 +1,4 @@
-# Hilltop Restaurant Website — V18
+# Hilltop Restaurant Website — V20
 
 Complete Astro static website for Hilltop Restaurant. Built from the V4 baseline, with carefully integrated V5 content changes.
 
@@ -63,7 +63,6 @@ Source and ZIP integrity checked. Production Astro build could not be completed 
 
 ## Still pending before launch
 - Hilltop SpotOn URL → `orderUrl` in `src/data/site.js`.
-- Ellington Pizza and Beni's website addresses → `family[].website` in `src/data/site.js`.
 - Confirm "Since 2013" on Our Story.
 - Photography (placeholders unchanged).
 - The printed food-menu PDF says the banquet room holds "up to 95 guests"; the banquet packet and website say 90 (buffet) / 85 (plated).
@@ -130,3 +129,15 @@ Dependencies could not be installed in the build environment (no network), so `a
 
 ## Deploy check
 If the live Food Menu still shows a thin line between categories, or large category headings, the latest `src/pages/menu.astro` didn't reach GitHub. Open it on GitHub and check it contains "V18 final menu spacing"; if not, upload that file again.
+
+## V19 changes (built on V18)
+- Food Menu: "Download Food Menu PDF" is now a rectangular outlined button with no arrow. It fills Espresso with white text on hover.
+- Banquets inquiry section: new "Contact our banquet team" card with labeled Email and Phone rows, properly spaced. The intro text no longer mentions the form being temporary.
+- Version tag is now v19.
+
+## V20 changes (built on V19)
+- New photos `public/photos/wood-fired-oven-*`, `chef-juan-*` and `bread-*`.
+- Homepage food carousel adds "Wood Fired Oven" and "Fresh Homemade Bread" (10 slides).
+- Homepage "Find us" carousel adds "Chef Juan", "Wood Fired Oven" and "Fresh Homemade Bread" (6 slides).
+- Family websites added in `src/data/site.js`: Ellington Pizza (ellingtonpizzarestaurant.com) and Beni's (benisct.com). "Visit website" buttons now show on Our Story and Contact.
+- Our Story "family" section redesigned: three restaurants side by side (Willington, Ellington, Vernon) joined by dotted lines, with still, freestanding logos (no boxes, soft shadow for depth). Each shows town, address, phone and a website button, with "You are here" on Hilltop. A faint H crest sits behind the heading. Stacks vertically on phones.

@@ -42,7 +42,6 @@ export const site = {
   orderUrl: '',
 
   // Shown on the Contact page under "Also in Our Family".
-  // TODO: add each restaurant's website address to `website` to show a "Visit website" link.
   family: [
     {
       name: 'Ellington Pizza Restaurant',
@@ -51,7 +50,7 @@ export const site = {
       cityLine: 'Ellington, CT 06029',
       phone: '860-872-3554',
       phoneHref: 'tel:+18608723554',
-      website: '',
+      website: 'https://www.ellingtonpizzarestaurant.com/',
     },
     {
       name: 'Beni’s Restaurant',
@@ -60,7 +59,7 @@ export const site = {
       cityLine: 'Vernon, CT 06066',
       phone: '860-875-4443',
       phoneHref: 'tel:+18608754443',
-      website: '',
+      website: 'https://www.benisct.com/',
     },
   ],
 };
