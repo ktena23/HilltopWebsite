@@ -1,4 +1,4 @@
-# Hilltop Restaurant Website — V11
+# Hilltop Restaurant Website — V13
 
 Complete Astro static website for Hilltop Restaurant. Built from the V4 baseline, with carefully integrated V5 content changes.
 
@@ -83,3 +83,17 @@ Dependencies could not be installed in the build environment (no network), so `a
 - Photos are in `public/photos/` as WebP in two sizes. The supplied drink and banquet photos were about 1024px wide; swap in full-size originals with the same file names for sharper images.
 - Not used: the shot with the photographer's light stand and the near-duplicate room angles.
 - Still placeholders: homepage food photo, homepage exterior ("Find us"), Our Story.
+
+## V12 changes (built on V11)
+- Homepage food section: the placeholder is replaced by a carousel of 8 dishes (Scallops Risotto, Red Bliss Pizza, Baja Fish Tacos, Fried Calamari, Red Fox Salad, Asian Tuna Salad, French Toast, Chicken Bacon Ranch Pizza), with arrows, dots and dish names. It changes every 5 seconds, pauses on hover or tap, supports arrow keys, and stays still for visitors who turn off motion. Photos are in `public/photos/food-*`.
+- "Your place, whatever the occasion" section: less padding, smaller heading and shorter cards.
+- Banquet band ("Bring everyone together") moved above the bar section.
+- "One more round" section: less padding, smaller heading, and a shorter landscape photo.
+- Homepage is about 550px shorter on desktop.
+- Still placeholders: homepage exterior ("Find us") and Our Story.
+
+## V13 changes (built on V12)
+- Homepage "Find us in Willington": the placeholder is replaced by a carousel of the fall exterior, patio, bar, dining room and bar seating. It works like the food carousel; both use the shared `.photo-carousel` styles and script.
+- Our Story: the placeholder is replaced by the dining room photo.
+- Not used: the sign close-up (it shows the older "restaurant & bar" sign as the subject) and a near-duplicate bar-room angle.
+- No photo placeholders remain on the site.
