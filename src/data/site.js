@@ -41,11 +41,11 @@ export const site = {
   // "Order Online" and opens SpotOn in a new tab — no other file needs editing.
   orderUrl: '',
 
-  // Social media (Contact page). CONFIRM these links open your real pages.
+  // Social media (Contact page). Confirmed by owner Dec 2026.
   social: {
-    facebook: 'https://www.facebook.com/hilltopwillington',
+    facebook: 'https://www.facebook.com/hilltopbarandrestaurant',
     instagram: 'https://www.instagram.com/hilltopwillington',
-    handle: 'Hilltop Willington',
+    handle: 'Hilltop Bar & Restaurant',
     instagramHandle: '@hilltopwillington',
   },
 

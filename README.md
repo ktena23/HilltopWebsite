@@ -1,4 +1,4 @@
-# Hilltop Restaurant Website — V22
+# Hilltop Restaurant Website — V23
 
 Complete Astro static website for Hilltop Restaurant. Built from the V4 baseline, with carefully integrated V5 content changes.
 
@@ -63,9 +63,6 @@ Source and ZIP integrity checked. Production Astro build could not be completed 
 
 ## Still pending before launch
 - Hilltop SpotOn URL → `orderUrl` in `src/data/site.js`.
-- Confirm "Since 2013" on Our Story.
-- Photography (placeholders unchanged).
-- The printed food-menu PDF says the banquet room holds "up to 95 guests"; the banquet packet and website say 90 (buffet) / 85 (plated).
 
 ## V9 verification
 Dependencies could not be installed in the build environment (no network), so `astro build` was not run. Every page was instead compiled through a TypeScript/JSX check of the Astro templates (no syntax errors), rendered, and screenshotted at desktop and phone widths; the mobile menu, menu category highlight, banquet email and internal links were tested in a browser. **Check the Cloudflare build log after committing.**
@@ -151,5 +148,10 @@ If the live Food Menu still shows a thin line between categories, or large categ
 ## V22 changes (built on V21)
 - Contact: removed the top banner ("Visit us / Come see us in Willington"). "Find us / Hilltop Restaurant" now starts right under the header and is the page's main heading.
 - Contact: the "Also in our family" column (now on Our Story) is replaced by "Follow us on social media", with Facebook and Instagram tiles, a line saying that's where to find daily and weekend specials and live music updates on Fridays and Saturdays, and three small tags.
-- Social links live in `site.social` in `src/data/site.js`. **They are educated guesses (facebook.com/hilltopwillington, instagram.com/hilltopwillington); confirm both open your pages and edit there if not.**
+- Social links live in `site.social` in `src/data/site.js`. (Facebook updated and Instagram confirmed in V23.)
 - "Get Directions" button arrow removed.
+
+## V23 changes (built on V22)
+- Facebook link is now https://www.facebook.com/hilltopbarandrestaurant (tile reads "Hilltop Bar & Restaurant"). Instagram @hilltopwillington confirmed.
+- "Since 2013" on Our Story confirmed by owner; no change needed.
+- `public/menus/hilltop-food-menu.pdf`: the banquet banner on page 2 now reads "up to **90** guests" (was 95), matching the banquet packet and website. The digits were redrawn in Gloock over the menu image, and the PDF's hidden searchable text was corrected too. **Update the original design file as well**, so the next exported menu doesn't bring back 95.
